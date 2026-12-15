@@ -7,13 +7,13 @@
 ## `~/sobre-mi`
 
 ```yaml
-nombre:     Cristian Sánchez
-rol:        Junior Backend Developer
-ubicacion:  Málaga, España
-formacion:  DAW · Máster FP en Inteligencia Artificial y Big Data
-foco:       APIs REST con NestJS y Spring Boot, arquitectura limpia y modular
-extra:      Formación en diseño gráfico → cuido el UI/UX aunque trabaje en backend
-buscando:   Proyectos backend o full-stack donde aprender, aportar y trabajar en equipo
+nombre:     Cristian Sánchez.
+rol:        AI & Big Data Engineer.
+ubicacion:  Málaga, España.
+formacion:  DAW · Máster FP en Inteligencia Artificial y Big Data.
+foco:       Ingeniería de datos, pipelines ETL/ELT, procesamiento de datos y desarrollo de soluciones de IA y Machine Learning.
+extra:      Formación en diseño gráfico → cuido el UI/UX aunque trabaje en backend.
+buscando:   Proyectos de IA, Big Data o Data Engineering donde aprender, aportar y trabajar en equipo.
 ```
 
 ## `~/stack`
@@ -26,7 +26,7 @@ buscando:   Proyectos backend o full-stack donde aprender, aportar y trabajar en
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
 **Frontend**
 
@@ -35,7 +35,7 @@ buscando:   Proyectos backend o full-stack donde aprender, aportar y trabajar en
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
-**Datos y herramientas**
+**Datos, herramientas, DevOps**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -43,6 +43,24 @@ buscando:   Proyectos backend o full-stack donde aprender, aportar y trabajar en
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+
+** AI & Data Science **
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
+
+**Big Data & Data Engineering**
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+
+** 
 
 ## `~/proyectos`
 
